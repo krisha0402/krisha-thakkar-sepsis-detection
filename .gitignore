@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# Environment
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Streamlit cache
+.streamlit/
+.cache/
+
+# Data files
+*.csv
+!sepsis_Data2.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
